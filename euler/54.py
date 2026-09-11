@@ -1082,8 +1082,8 @@ def compare(score1, score2) -> bool | None:
 
 def highcard_compare(hand1, hand2) -> bool | None:
     return compare(
-        tuple(sorted(value(card) for card in hand1)),
-        tuple(sorted(value(card) for card in hand2)),
+        tuple(sorted((value(card) for card in hand1), reverse=True)),
+        tuple(sorted((value(card) for card in hand2), reverse=True)),
     )
 
 def flush_compare(hand1, hand2) -> bool | None:
