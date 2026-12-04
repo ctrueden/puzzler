@@ -1,0 +1,14 @@
+[project]
+name = "puzzler"
+version = "0.0.0.dev0"
+description = "Let's practice programming"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gmpy2>=2.3.2",
+    "graphlib>=0.9.5",
+    "networkx>=3.7",
+    "numpy>=2.5.5",
+    "primefac>=2.0.12",
+    "sympy>=1.14.0",
+]
